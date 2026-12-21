@@ -4,11 +4,12 @@
 
 # rattle-mode
 
-An Emacs major mode for the Rattle programming language (`.rt` files), including embedded AnTT contract and proof blocks inside `{ ... }`. For standalone `.antt` files, see [antt-mode](https://github.com/widefox/antt-mode).
+An Emacs major mode for the [Rattle](https://github.com/anthropics/rattle) programming language (`.rt` files), including embedded AnTT contract and proof blocks inside `{ ... }`. For standalone `.antt` files, see [antt-mode](https://github.com/widefox/antt-mode).
 
 - **Version:** 0.1
 - **Author:** Johnathon Weare (<jrweare@gmail.com>)
 - **Repository:** <https://github.com/widefox/rattle-mode>
+- **Rattle homepage:** <https://github.com/anthropics/rattle>
 - **Requirements:** GNU Emacs 27.1+ (zero third-party package dependencies)
 
 ## Example
@@ -103,6 +104,7 @@ make clean    # remove *.elc files
 
 ## Related
 
+- [Rattle](https://github.com/anthropics/rattle) — Upstream Rattle language, compiler, and AnTT proof assistant (Anthropic research preview).
 - [antt-mode](https://github.com/widefox/antt-mode) — GNU Emacs (29.1+) major mode for standalone AnTT proof assistant files (`.antt`), including the `"antt"` Quail Unicode input method, CLI helpers, and Eglot (`antt lsp`) support.
 
 ## Author
