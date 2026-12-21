@@ -1,0 +1,8 @@
+# Copyright (C) 2026 Johnathon Weare
+# Author: Johnathon Weare <jrweare@gmail.com>
+# SPDX-License-Identifier: GPL-2.0-only
+*.elc
+*~
+#*#
+.pdc-check-matrix.json
+improvement-store*.jsonl*
